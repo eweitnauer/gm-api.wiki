@@ -1,4 +1,4 @@
-# Embedding the Graspable Math Canvas in a web page
+# Embedding a Graspable Math Canvas in a web page
 
 In order to include the GM canvas into a web page, include a script tag to load the `gm-inject.js` script. Then call the `loadGM` method to load all GM scripts and css files when you want to use GM on the page. Pass a callback to `loadGM` get notified when everything is ready. At that point, you can insert a GM canvas into the page using `gmath.ui.CanvasFactory`.
 
