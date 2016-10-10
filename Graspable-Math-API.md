@@ -17,7 +17,7 @@ loadGM(initCanvas, { version: '0.12.0' });
 
 function initCanvas() {
   console.log('using gmath version', gmath.version);
-  canvas = new gmath.ui.CanvasFactory( '#gm-div');
+  canvas = new gmath.ui.CanvasFactory('#gm-div');
   canvas.model.createDL({ eq: '2x-1=3', pos: { x: 'center', y: 50 } });
 }
 </script>
