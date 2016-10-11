@@ -13,7 +13,7 @@ Minimal example:
 <body>
 <div id='gm-div' style="margin: 20px; height: 400px"></div>
 <script>
-loadGM(initCanvas, { version: '0.12.0' });
+loadGM(initCanvas, { version: '0.12.1' });
 
 function initCanvas() {
   console.log('using gmath version', gmath.version);
