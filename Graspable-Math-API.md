@@ -48,10 +48,36 @@ Unless disabled, the user can create new derivations and remove existing ones on
 
 ### Changes in the State of a Derivation
 
-In order to react to the mathematical state of derivations on a canvas, you can listen to change events on a derivation. If `dl` is a derivation object, use `dl.events.on('change', callback)`. The callback method will be called with an event object with these fields:
+In order to react to the mathematical state of derivations on a canvas, you can listen to change events on a derivation. If `der` is a derivation object, use `der.events.on('change', callback)`. The callback method will be called with an event object with these fields:
 
-* ``
-* ``
+this.type = 'Change';
+  this.performee = id;
+  this.performee_type = 'DL';
+  this.time = Date.now();
+  this.row = row_idx;
+  this.model = model;
+
+* `type`... is 'change'
+* `row`... index of the derivation row that changed or was created
+* `model`... an AlgebraModel object of the changed or new row
+
+Call `model.to_ascii()` to get a string representation of the model's state. To check the state of a whole derivation, you can iterate over its rows array (`der.rows`) and look at the model in each row (`der.rows[0].model`).
+
+Here is a code example that listens to change events on all derivations on a canvas and creates a textbox with the text "Success!" when any of the derivations reaches the state "x=1". Call this method in the above example right after inserting the canvas.
+
+```js
+function setupListeners(canvas) {
+  canvas.model.on('create', function(evt) {
+    if (evt.target.type !== 'derivation') return;
+    // register a change listener on each new derivation
+    evt.target.on('change', function(evt) {
+      if (evt.model.to_ascii() === 'x=1') {
+        canvas.model.createElement('textbox', { text: 'Success!', pos: { x: 'center', y: 'center' }});
+      }
+    });
+  });
+}
+```
 
 
 
