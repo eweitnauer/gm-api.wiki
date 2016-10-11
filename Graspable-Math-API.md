@@ -18,7 +18,7 @@ loadGM(initCanvas, { version: '0.12.0' });
 function initCanvas() {
   console.log('using gmath version', gmath.version);
   canvas = gmath.insertCanvas('#gm-div');
-  canvas.model.createElement('derivation', { eq: '2x-1=3', pos: { x: 'center', y: 50 } });
+  canvas.model.createElement('derivation', { eq: '2x+1=3', pos: { x: 'center', y: 50 } });
 }
 </script>
 ```
@@ -70,9 +70,10 @@ function setupListeners(canvas) {
   canvas.model.on('create', function(evt) {
     if (evt.target.type !== 'derivation') return;
     // register a change listener on each new derivation
-    evt.target.on('change', function(evt) {
+    evt.target.events.on('change', function(evt) {
+    	console.log('new state: ', evt.model.to_ascii());
       if (evt.model.to_ascii() === 'x=1') {
-        canvas.model.createElement('textbox', { text: 'Success!', pos: { x: 'center', y: 'center' }});
+        canvas.model.createElement('textbox', { text: 'Success!', pos: { x: 20, y: 20 }});
       }
     });
   });
