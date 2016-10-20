@@ -12,7 +12,7 @@ The canvas ties together a toolbar and a working area where the user can draw an
 
 Holds all elements on the canvas.
 
-**createElement**(*type*, *options*, *[method]*, *[callback])
+#### [#](#createElement) **createElement**(*type*, *options*, *[method]*, *[callback])
 
 Creates a new canvas element. GM comes with the build-in element types 'derivation', 'textbox', 'image', 'ggb-panel' and 'ggb-element'. The *options* object is passed to the constructor of the element that is created. You should always pass `pos: {x, y}` as an option. The string passed as *method* parameter is written to the logging database, and the function passed as *callback* will be called with the created element as parameter once it is initialized and displayed.
 
