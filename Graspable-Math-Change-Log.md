@@ -1,4 +1,4 @@
-Release 0.12.3
+## Release 0.12.3
 
 - better sign handling (eweitnauer/gm-apps#459, eweitnauer/gm-apps#460)
 - nicer share menu (tabbed menu & subject + body field for email)
