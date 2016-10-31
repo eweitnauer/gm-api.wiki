@@ -1,3 +1,11 @@
+## Release 0.12.4
+
+- fixed bug in loading old save files
+- `gmath.canvasEvents` for public API
+- users can still drag after hold
+- fixed crash when holding on single number (eweitnauer/gm-apps#418)
+- cleaned up `CanvasModelView` and `CalculatePowerAction`
+
 ## Release 0.12.3
 
 - better sign handling (eweitnauer/gm-apps#459, eweitnauer/gm-apps#460)
