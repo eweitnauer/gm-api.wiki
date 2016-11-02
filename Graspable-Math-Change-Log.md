@@ -1,3 +1,10 @@
+## Release 0.12.5
+
+- new help system with iframes in modal dialogs
+![image](https://cloud.githubusercontent.com/assets/53043/19940523/5adda9e6-a103-11e6-85b2-fa4ddf809b37.png)
+- new method `canvas.callWhenReady(callback)`
+- allow to parsing operators and function names as variable names when in quotes (e.g. "+" or "sin")
+
 ## Release 0.12.4
 
 - fixed bug in loading old save files
