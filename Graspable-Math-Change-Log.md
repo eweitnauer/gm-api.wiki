@@ -1,3 +1,34 @@
+## Release 0.12.6
+
+- new actions for dragging to break into and out of brackets
+- new action: `a-a` now turns into `0` for any expression `a` (eweitnauer/gm-apps#448)
+- for all keyboard actions, the derivation is scrolled into view and edited terms are highlighted (eweitnauer/gm-apps#464)
+- a video dialog can be shown after some time of inactivity
+- derivations are automatically kept in the visible area after substitution and rewriting (eweitnauer/gm-apps#468, eweitnauer/gm-apps#427)
+- simplified language of keyboard notices
+- fixed: DL Font Sizes are not saved/loaded correctly (eweitnauer/gm-apps#480)
+- fixed: passing through any number of signs when moving a factor into or out of a fraction (eweitnauer/gm-apps#473)
+- fixed: crash on saving inequality fountain actions
+- fixed: crash on empty or unchanged keyboard input in keyboard actions (eweitnauer/gm-apps#485, eweitnauer/gm-apps#489)
+- fixed bug in help dialogs after loading a saved canvas
+- API update: use `canvas.model.on()` instead of `gmath.canvasEvents.on()`; new event `move`
+- check if save file exists before loading
+
+Technical Changes:
+
+- renamed action: `EquationFountain` => `EquationFountainAction`, `InequalityFountain` => `InequalityFountainAction`
+- improvements to our testing framework (eweitnauer/graspable-math#867, eweitnauer/graspable-math#861)
+- new method canvasModel.scrollToViewElement + animated scrolling
+- updated to tree.js@1.3.3 (`remove` and `remove_range` now set the nodes' parent link to null) and jquery@3.1.1
+- `select_text_on_create` option of textboxes is false by default now
+- new `show_welcome_tutorial` option for canvas factory
+- renamed several classes
+  - DerivationList ==> Derivation
+  - gmath.ui.TextBox ==> gmath.TextBox
+  - gmath.ui.CanvasFactory ==> gmath.Canvas
+  - gmath.ui.CanvasElement ==> gmath.CanvasElement
+  - gmath.ui.CanvasImage ==> gmath.CanvasImage
+
 ## Release 0.12.5
 
 - new help system with iframes in modal dialogs
