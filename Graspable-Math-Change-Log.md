@@ -7,6 +7,7 @@
 - to_latex method for Brackets and AbsVal (use \left and \right)
 - restricted `a-a` action cases (eweitnauer/gm-apps#503)
 - fixed cancelling bug on tap (eweitnauer/gm-apps#500)
+- automatically extend canvas vertically size to include newly created elements
 
 ## Release 0.12.6
 
