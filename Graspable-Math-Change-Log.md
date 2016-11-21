@@ -1,3 +1,13 @@
+## Release 0.12.7
+
+- refactored homework problems - load on menu click and once per page
+- Canvas option for showing help on load
+- fixed "done" button in help dialogs
+- own file for absolute value class
+- to_latex method for Brackets and AbsVal (use \left and \right)
+- restricted `a-a` action cases (eweitnauer/gm-apps#503)
+- fixed cancelling bug on tap (eweitnauer/gm-apps#500)
+
 ## Release 0.12.6
 
 - new actions for dragging to break into and out of brackets
