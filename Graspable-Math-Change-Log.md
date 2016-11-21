@@ -1,3 +1,7 @@
+## Release 0.12.8
+
+- fixed loading bug affecting scrubbing of substitutions
+
 ## Release 0.12.7
 
 - refactored homework problems - load on menu click and once per page
