@@ -1,3 +1,22 @@
+## Release 0.12.10
+
+- more robust scrubbing for actions AddSubNumbers, DragSplitNegatives, FactoringCommonTerms, FractionCancelTermsAction
+- only show term traces from one derivation at a time
+- fixed polynomial expansion issue (eweitnauer/gm-apps#515) and DivideRationalNumbersAction bug
+- "load material" button for GGB element
+- better handling of functions in ggb-panel
+- keep more of the initial options when loading a saved canvas state
+- highlight entries in GGB panel on hover
+- fixes css-overflow property of canvas when the toolbar is disabled
+
+## Release 0.12.9
+
+- fixed loading of all action types
+- line mappings are drawn for terms with subscripts
+- renamed action `polynomialExpansionAction` to `PolynomialExpansionAction`
+- renamed action `combineStackedExponentsUpAction` to `CombineStackedExponentsUpAction`
+- ggb elements are highlighted when inspecting a derivation term
+
 ## Release 0.12.8
 
 - fixed loading bug affecting scrubbing of substitutions
