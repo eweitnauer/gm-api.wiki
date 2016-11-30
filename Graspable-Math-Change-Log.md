@@ -1,8 +1,8 @@
 ## Release 0.12.10
 
-- more robust scrubbing for actions AddSubNumbers, DragSplitNegatives, FactoringCommonTerms, FractionCancelTermsAction
+- more robust scrubbing for actions `AddSubNumbers`, `DragSplitNegatives`, `FactoringCommonTerms`, `FractionCancelTermsAction`
 - only show term traces from one derivation at a time
-- fixed polynomial expansion issue (eweitnauer/gm-apps#515) and DivideRationalNumbersAction bug
+- fixed polynomial expansion issue (eweitnauer/gm-apps#515) and `DivideRationalNumbersAction` bug
 - "load material" button for GGB element
 - better handling of functions in ggb-panel
 - keep more of the initial options when loading a saved canvas state
