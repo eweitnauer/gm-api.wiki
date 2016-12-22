@@ -1,3 +1,28 @@
+## Release 0.12.13
+
+- fix: make sure we capture keyboard events when GM runs in an iframe
+- fix: correctly log gmath version in save files
+- API addition: new canvas option `content_min_width`: specifies the minimum width of the canvas content area
+
+## Release 0.12.12
+
+- external links for help pages + customization via `gmath.getHelpEntries()`
+
+## Release 0.12.11
+
+- fixed several bugs in MathXL sidebar (eweitnauer/gm-apps#513)
+- save student work in MathXL sidebar
+- improved target areas for moving addends across the equal sign (eweitnauer/gm-apps#505)
+- updated embed snippet for share menu
+- don't show action indicator for delays <150ms
+- new save file and classroom API methods for the logging server
+- hide native keyboard on touch devices (eweitnauer/gm-apps#514)
+- new elements are inserted at the center of the canvas; insert menu does not prompt for location anymore
+- fixed loading of several ggb elements at once
+- new help menu entry for working with negative numbers
+- added submit menu to the canvas (asks for student name and classroom code)
+- fix for submit dialog: restricted save file locations to unstable, stable, and mac
+
 ## Release 0.12.10
 
 - more robust scrubbing for actions `AddSubNumbers`, `DragSplitNegatives`, `FactoringCommonTerms`, `FractionCancelTermsAction`
