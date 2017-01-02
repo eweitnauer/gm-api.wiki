@@ -1,3 +1,33 @@
+## Release 0.13.2
+
+- fixed undoing the insertion of images, elements from the insert menu, and paths
+- fixed loading & scrubbing for id-actions (like loading `1*x` or scrubbing the `1` in `1*2`)
+
+## Release 0.13.1
+
+- fixes bug in term tracing
+
+## Release 0.13.0
+
+- new semantics-based animations 🎉 
+- fixed many previous animation bugs
+- html instead of svg based math rendering, which is faster and more compatible across browsers
+- improved term tracing: works across derivations
+- on touch devices, dragged nodes are moved up so they aren't hidden by the finger
+- fixed `CanvasImage` resizing bug
+- improved term traces for several actions
+- fixed bug with keyboard rewrite when turning a subtracted term into a product
+- improved layout: more space after subscripts
+- new system to ensure backwards compatibility with old save files
+- fixed video dialog bug
+- mark the elements that were just created via the insert menu
+- fixed slow scrolling bug on touch devices
+
+## Release 0.12.14
+
+- support for parsing more latex expressions as found on wikipedia
+- fixed parsing bug with numbers multiplication without multiplication signs
+
 ## Release 0.12.13
 
 - fix: make sure we capture keyboard events when GM runs in an iframe
