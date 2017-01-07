@@ -1,3 +1,18 @@
+## Release 0.13.3
+
+- new gestures to add fractions with different denominators
+- fixes issue with rewriting inequalities on the keyboard
+- option to turning term traces across derivations on and off
+- added play buttons for demo videos inside the homework menu
+- don't show related videos after playback in the video dialog
+- improved UI of the email tab in the share menu
+- smarter positioning of elements inserted via the insert-menu
+- smarter behavior of the spacebar to select more nodes
+- fixed issue with rewriting expressions with greek letters on the keyboard
+- added absolute value button to the keyboard
+- fixed issue with parsing absolute value brackets
+- the gesture to move a term out of a denominator has a micro delay now
+
 ## Release 0.13.2
 
 - fixed undoing the insertion of images, elements from the insert menu, and paths
