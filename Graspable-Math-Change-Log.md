@@ -1,3 +1,16 @@
+## Release 0.13.6
+
+- better support for older browsers that require a `-webkit-` prefix for the `transform` css style and don't support `Array.find` and `Array.findIndex`
+
+## Release 0.13.5
+
+- place paths in front of all other canvas elements
+- fixes incompatibility with older browsers (don't use Array.keys())
+
+## Release 0.13.4
+
+- fixed rendering issue with chained actions affecting factoring
+
 ## Release 0.13.3
 
 - new gestures to add fractions with different denominators
