@@ -1,3 +1,133 @@
+## Release 1.0.1
+
+- back to simpler & more reliable node-map strategy for keyboard rewriting of expressions
+- help menu highlights new entries
+- adjusting volume for video instructions
+- fixes bug with inserting textboxes
+- fixes newly introduced help menu bug
+
+## Release 1.0.0
+
+- improvements to trigger areas for many actions
+- new, improved commuting behavior; it is now much easier to choose whether to commute or combine terms in a product or sum
+- show multiple terms traces at the same time; select additional starting terms with shift+click or by holding with one finger and tapping with a second finger
+![image](https://cloud.githubusercontent.com/assets/53043/23520734/34f33d18-ff4a-11e6-8336-933f522c4e7b.png)
+- tapping on the canvas background or pressing ESC clears all term traces
+- fixed first-line-edit action
+- updated the help menu
+- hide/show and resize the GGB side panel
+- hide/show the GGB toolbar
+![image](https://cloud.githubusercontent.com/assets/53043/23520855/97bcd490-ff4a-11e6-9c4b-ed5e6ea0f131.png)
+- new selection method on touchscreens replacing rubber-banding: while dragging terms, tap additional terms to select them
+![image](https://cloud.githubusercontent.com/assets/53043/23520891/b3d17690-ff4a-11e6-829b-4d0b2fb4adec.png)
+- fixed undo/redo for no-change action sequences
+- fixed how we treat splitting negative factors in roots: introduce restraints when potentially negative
+- fix for substitution where sometimes not all targets would get substituted
+- saving & loading now saves and restores the selected canvas mode
+- slightly increased micro-delays to avoid accidental triggering of actions
+- flipping normal terms like `x` into  `1/x^-1` with a gesture is disabled by default now: it was too easy to trigger and is very rarely used; the gesture still works for power expressions like `x^2`
+- fixed positioning bug with canvas notices
+- rewriting with keyboard will make guesses about the link structure now; e.g. replacing `bx` with `a* (bx)/a` will link the `b` to the `b` and the `x` to the `x` now
+- fixed an issue with multiple touches in erase mode
+
+## Release 0.16.1
+
+- fixes a newly introduced problem with replays
+
+## Release 0.16.0
+
+- no unnecessary repositioning when dragging nodes to the very left or right of an expression
+- fixed issues with several keyboards being up at once or interfering with each other
+- new "long var" key on the keyboard that supports multi-letter variable names
+- fixed an issue with linking the same object across multiple geogebra elements
+- fixes an issue with substituting into subscripted variables
+- the homework menu now includes the chapter and problem number in the problem text
+- fixes an issue where entering a non-parsable expression on the keyboard would create an empty element on the canvas
+- only allow substituting when a single node range is selected
+- can click on placeholders now to fill in a value; keyboard approves any replacement for a placeholder
+- fixed race condition during loading that sometimes affected the layout of url-based equations
+- improved term tracing when rewriting expressions with the keyboard
+- improved action target boxes for commute actions on fractions
+- the left-most and right-most action target boxes are increased less in their size than before, fixing interference with substitution and unintended action triggering
+- improved target boxes for pulling factors or addends off a numerator
+- don't trigger shake actions if too far away from the expression
+
+## Release 0.15.3
+
+- GM supports placeholders now, and they look like this: ⬚
+  placeholders are supposed to be used as targets for term-substitution similar to variables, but any placeholder is potentially different from any other placeholder, so you can't add `⬚+⬚` to get `2*⬚`
+- highlight all targets before the substitution is triggered
+- don't require slowing down dragging to trigger re-selection actions
+- fixed a bug that prevented updating changes across multiple GGB windows
+- fixed a bug that broke scrubbing a substitution source from negative to positive values
+
+## Release 0.15.2
+
+- fixes bug that prevented actions from triggering
+
+## Release 0.15.1
+
+- new substitution method that allows dragging of substitutes directly onto other terms
+- derivations get moved to the top in their z-order on hovering or selection
+- all actions have a micro-delay now
+- actions are prevented from triggering when the nodes are dragged too far from the derivation
+- temporarily disabled combine-equations action
+
+## Release 0.14.4
+
+- more flexible parsing of latex expressions
+- fixed loading & saving issue affecting the fraction expand action
+- show a notice if parsing a drag-n-drop latex expression fails
+- allow drawing multiple paths at once on multi-touch devices
+- fixed issue with undoing number scrubbing
+- numbers and the indicator dot only move up above the finger on small touch screens now
+- using bootstrap alert css for canvas notifications now
+- fixed term tracing issue with abs-value-relation action
+- fixes issue with term traces after undo-redo sequence
+- fixed logging of abs-value-relation action
+- fixed wiggling animation of terms for the tutorials
+- fixed compatibility issue with browsers not supporting `Number.isInteger`
+- added new Canvas option `disable_notifications`
+
+## Release 0.14.3
+
+- horizontal movement during scrubbing changes scrubbing precision
+
+## Release 0.14.2
+
+- fix: now saving & loading deleted algebra models if they are still referenced in substitution actions
+
+## Release 0.14.1
+
+- fixes term traces for clone action
+- added video on adding fractions to the help menu
+- fixed failing test cases; more efficient action selection in as-operator
+- fixed video dialog behavior when loading a new canvas
+- updated help menu width
+
+## Release 0.14.0
+
+- new action that resolves absolute values in equations and inequalities into two equations / inequalities
+- improved rendering of exponents, they are closer to the base now
+- extending fractions now works for non-fraction targets, too (e.g. pulling the `2` in `1/2 + 3` onto the `3`)
+- logging options of derivations on creation
+- briefly pause at the end of videos in the video dialog
+- fixed Algebrite bug that prevented rewriting of negative fractions with the keyboard
+- it is now always possible to pull fractions out of a denominator, including when the numerator is `1`
+- fixed parsing and rewriting of absolute value expressions on the keyboard
+- fixed an inconsistency in the move-into-brackets action (e.g., you can now move `x` to turn `2*x*((2+3))` into `2*(x*(2+3))`)
+- stop action timeouts on extending the selection (e.g. with spacebar)
+- fix: don't pass through inequalities when searching parents terms for tap action targets
+- fix: only reset math expressions linked to GeoGebra if they actually changed in an interaction
+
+## Release 0.13.8
+
+- fixes rendering issues with term traces (moves them behind the math symbols)
+
+## Release 0.13.7
+
+- new derivation.row_events.dbltap event
+
 ## Release 0.13.6
 
 - better support for older browsers that require a `-webkit-` prefix for the `transform` css style and don't support `Array.find` and `Array.findIndex`
