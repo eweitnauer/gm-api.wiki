@@ -54,7 +54,7 @@
 
 ## Release 0.15.3
 
-- GM supports placeholders now, and they look like this: ⬚
+- GM supports placeholders now 🎉 They look like this: ⬚  
   placeholders are supposed to be used as targets for term-substitution similar to variables, but any placeholder is potentially different from any other placeholder, so you can't add `⬚+⬚` to get `2*⬚`
 - highlight all targets before the substitution is triggered
 - don't require slowing down dragging to trigger re-selection actions
@@ -67,7 +67,7 @@
 
 ## Release 0.15.1
 
-- new substitution method that allows dragging of substitutes directly onto other terms
+- 🎉🎉 new substitution method that allows dragging of substitutes directly onto other terms
 - derivations get moved to the top in their z-order on hovering or selection
 - all actions have a micro-delay now
 - actions are prevented from triggering when the nodes are dragged too far from the derivation
