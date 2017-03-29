@@ -7,9 +7,14 @@
 
 - updated help menu
 - don't overwrite local sharing, loading and saving toolbar options when loading a save file
+
 ## Release 1.1.0
 
-
+- new save, load, and share menu that is bound to user logins
+![image](https://cloud.githubusercontent.com/assets/53043/24117830/0eed26f6-0d82-11e7-8150-5d8541a2f42b.png)
+- fixes a freezing bug on picking up certain terms in equations
+- changed API: you can no longer pass an save_id as the last parameter of the `gmath.Canvas()` constructor. Instead, call the new `gmath.Canvas.createFromSaveId(save_id, container, options, callback)` method
+- new methods `AlgebraModel.areTheSame()` and `AlgebraModel.prototype.isTheSameAs()`
 
 ## Release 1.0.1
 
