@@ -1,3 +1,16 @@
+## Release 1.1.2
+
+- `new gmath.Canvas()` does not change the styling of the passed container anymore
+- fix load option priority for `gmath.Canvas.createFromSaveId()` so that passed options overwrite the savefile options
+
+## Release 1.1.1
+
+- updated help menu
+- don't overwrite local sharing, loading and saving toolbar options when loading a save file
+## Release 1.1.0
+
+
+
 ## Release 1.0.1
 
 - back to simpler & more reliable node-map strategy for keyboard rewriting of expressions
