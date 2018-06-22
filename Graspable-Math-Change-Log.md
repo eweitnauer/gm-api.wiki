@@ -1,3 +1,71 @@
+## Release 2.1.1
+
+- new help menu entry for the user modes
+
+## Release 2.1.0
+
+Introducing modes and a settings menu with the following effects:
+
+- exploration mode: *show trigger hints, show destination hints, show action names*
+- presentation mode: *show destination hints*
+- work mode: *auto-trigger actions on hover*
+
+Other changes
+
+- allow user left- or right-multiply when distributing a factor
+- closing the keyboard when loading a file
+
+## Release 2.0.3
+
+- change to transform mode after inserting a derivation
+- better visualization of term traces on subscripts
+- adjusted how GGB elements get highlighted
+- derivation row handles scale with the font size now
+- API: `AlgebraView` option `use_arithmetic_multiplication_symbol`
+
+## Release 2.0.2
+
+- new `gmath.options.use_arithmetic_multiplication_sym` setting is working now and is set to false by default
+
+## Release 2.0.1
+
+- fixes problem with automatic simplification after actions not being triggered
+- skip & limit for data retrieval API
+- global option to change multiplication operator symbol `gmath.options.use_arithmetic_multiplication_sym`
+- don't init video dialog if there is no toolbar
+- fix bug with removing a derivation while the user is interacting with it
+
+## Release 2.0.0
+
+API changes:
+
+- new Canvas option for a custom login method (`custom_login_method`) used by the load, save, and share menu
+- new timing options in AlgebraView: `trigger_delay_minimum` (in ms) and `trigger_delay_factor`
+- new methods to insert static AlgebraViews outside of a gm canvas and to rescale existing AlgebraViews:
+  - `AlgebraView.createStaticExpression(container, expression, options)`
+  - `AlgebraView.prototype.scaleToSize(options)`
+  - `AlgebraView.prototype.scaleToContainer(options)`
+- new load and save API for the canvas:
+  - `Canvas.prototype.save(callback)`
+  - `Canvas.prototype.toJSON()`
+  - `Canvas.prototype.loadFromFile(file_id, clearCanvas, callback)`
+  - `Canvas.prototype.loadFromJSON(json, clearCanvas, callback)`
+  - `Canvas.prototype.{un}archiveFile(meta_data, callback)`
+
+Interface & math changes:
+
+- trigger any action on release
+- slower animations
+- divisions with integer vs. non-integer results now have different priorities
+- require a double tap to turn an fraction into a real number
+- fixed a keyboard display bug in Firefox
+- brought back the load material button for GeoGebra panels
+- option to append a loaded file to the bottom of the current file
+
+General changes:
+
+- more stability and automatic error reporting through added try-catch blocks
+
 ## Release 1.1.2
 
 - `new gmath.Canvas()` does not change the styling of the passed container anymore
