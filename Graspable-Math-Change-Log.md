@@ -1,3 +1,71 @@
+## Release 2.6.6 (June 2018)
+
+- fixes factoring bug (happened in `x+1/x`, when  dragging the `x` in the denominator onto the other `x`)
+- don't extend fractions via dragging when the denominator already includes the term (In `1/2 + 1/3`, allow dragging `2` onto `1/3` to get `1/2 + 2/(2*3)`, but don't allow dragging the two in `1/2 + 1/2`)
+
+## Release 2.6.5 (May 2018)
+
+- Google Classroom fix: don't break when picking a course without any students enrolled
+
+## Release 2.6.4 (May 2018)
+
+- remove gm-auth-token in localStorage in a cleaner way
+
+## Release 2.6.3 (April 2018)
+
+- Added Google Classroom Integration help menu entry.
+
+## Release 2.6.2 (March 2018)
+
+- Added canvas option to disable share menu tab.
+
+## Release 2.6.1 (March 2018)
+
+- Fixes a file loading bug with the add-sub resolve cases action.
+
+## Release 2.6.0 (March 2018)
+
+Google Classroom Integration
+
+- added JWT based authorization including session management via localStorage
+- user class now handles login through client-side Google API
+- share menu has a Google Classroom option now
+- index-dev.html now handles login and logout logic – much better debugging environment!
+- fixed bug that would ignore custom_login_method option
+- work on rending a footer for GC info on the canvas
+- fixed display of math sheet owner in title
+- Canvas.save() now takes an option object as first parameter that can contain a ‘transferOwnership’ and a ‘clone’ field
+- replace "reset button" with "new sheet" button
+- rewrite URL on duplicate and load
+- fixed getURLParameter() bug
+- new helper method getAllURLParameters()
+- standard login method is now via google client script
+
+...
+
+## Release 2.1.5
+
+- added `eval_to_real` option to `termsToAlgebriteString()` method and `integers_as_reals` option to `AlgebraModel.to_ascii()` method
+- don't throw an exception when rendering an empty `AlgebraModel`
+
+## Release 2.1.4
+
+- update to latest version of geom-tiny.js
+- fixed bug that prevented loading of math sheets with geogebra components in firefox
+
+## Release 2.1.3
+
+- fixes bug that would size the derivation handles incorrectly
+- preselect expression in keyboard on shake to rewrite so that typing will replace the current expression
+- the rubberband selection of terms is back!
+
+## Release 2.1.2
+
+- fixed loading priorities of canvas user mode options
+- fixed positioning of svgs layers in canvas
+- fixed settings menu bug when no preset is active
+- added new gmath option: `gmath.options.actions.allow_non_equivalent_keyboard_rewrite`
+
 ## Release 2.1.1
 
 - new help menu entry for the user modes
